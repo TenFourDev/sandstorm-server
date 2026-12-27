@@ -2,7 +2,7 @@ Contact me on Discord (username): SuspiOwl
 Discord: https://discord.tenfour.id
 
 Zombie Mode:
-- 4vs64 Zombie (56-72 zombies, depending on map sizes)
+- 6vs126 Zombie (108-144 zombies, depending on map sizes)
 - 2x Primary & Secondary Ammo, 3x Launcher Ammo (single use launcher unaffected)
 - FullyLoaded mutator (Gun Master class, no Commander / Fire Support)
 - Ping Mod (press T)
