@@ -1,0 +1,12 @@
+Contact me on Discord (username): SuspiOwl
+Discord: https://discord.tenfour.id
+
+Zombie Mode:
+- 6vs72 Zombie
+- 2x Primary & Secondary Ammo, 2x Launcher Ammo (single use launcher unaffected)
+- FullyLoaded mutator (Gun Master class, no Commander / Fire Support)
+- 1 starting wave, +1 wave per objective
+- 15 seconds wave respawn time
+- 60 seconds objective stall counter (60 seconds to re-capture objective before losing)
+
+Have Fun!
